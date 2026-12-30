@@ -1,0 +1,18 @@
+{
+  "name": "love-heart-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram bot that sends a message with an inline button opening the love-heart Mini App",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "grammy": "^1.35.0"
+  }
+}
